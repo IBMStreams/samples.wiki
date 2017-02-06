@@ -16,7 +16,8 @@ Once your sample is ready, create a pull request.  In the pull request, please p
  2. Description (150 characters or less). More details can go in the `README.md` file.
  3. Link to the related blog post on Streamsdev or elsewhere, if applicable.
  4. Toolkit(s) used/demonstrated. Omit if no specialized toolkits are used.
- 1. Operator(s) used/demonstrated. 
- 6. Does this sample integrate with other Streams related technologies, such as Bluemix or [Edgent](https://edgent.apache.org/)?
+ 5. Operator(s) used/demonstrated. 
+ 6. Languages other than SPL used.
+ 7. Does this sample integrate with other Streams related technologies, such as Bluemix or [Edgent](https://edgent.apache.org/)?
 
 We will review your pull request as quickly as possible! Thank you for contributing!
