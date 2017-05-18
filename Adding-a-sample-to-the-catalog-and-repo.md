@@ -19,7 +19,7 @@ Make sure your sample project has a `README.md` file that contains information a
 If the sample cannot be run in the Streaming Analytics service on Bluemix as-is, are there some minor modifications that can be made to get it ready? Please look at [some common obstacles and their workarounds on Streamsdev.](https://developer.ibm.com/streamsdev/docs/getting-spl-application-ready-cloud/)
 
 
-##Submitting the sample
+## Submitting the sample
 As was mentioned before, you can either create a pull request to add your sample to this repository or open an issue so that it is referenced in the catalog.
 
 In your issue or pull request, please provide the following information:
