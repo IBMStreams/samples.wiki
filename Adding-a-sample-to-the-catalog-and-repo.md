@@ -12,11 +12,11 @@ Make sure your sample project has a `README.md` file that contains information a
 * Supported streams versions
 * Instructions on how to run the sample (Any submission or compile time variables, ports, e.t.c that must be specified)
 * Dependencies, such as additional toolkits, or third party libraries that must be downloaded.
-* Bluemix support: Can  the sample be run in the Streaming analytics service on Bluemix? If yes, would it be possible to include a `.sab `file ready for deployment? Specify the location of the `sab` file within the project if you do.
+* Streaming Analytics support: Can  the sample be run in the Streaming Analytics service on IBM Cloud? If yes, would it be possible to include a `.sab `file ready for deployment? Specify the location of the `sab` file within the project if you do.
 * Helpful comments in the code.
 
 ### Cloud readiness: 
-If the sample cannot be run in the Streaming Analytics service on Bluemix as-is, are there some minor modifications that can be made to get it ready? Please look at [some common obstacles and their workarounds on Streamsdev.](https://developer.ibm.com/streamsdev/docs/getting-spl-application-ready-cloud/)
+If the sample cannot be run in the Streaming Analytics service on IBM Cloud as-is, are there some minor modifications that can be made to get it ready? Please look at [some common obstacles and their workarounds on Streamsdev.](https://developer.ibm.com/streamsdev/docs/getting-spl-application-ready-cloud/)
 
 
 ## Submitting the sample
